@@ -36,4 +36,8 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/powershell-dark.svg"><img src="./assets/stack/powershell-light.svg" alt="PowerShell" title="PowerShell" width="30" height="30"></picture>
 </p>
 
-<a name="硬件与设备"></a>我用 Vue 开发美食地图的检索界面，把筛选结果和地图标记联动起来。按城市和菜系找到餐厅后，点开标记就能查看评分和长评。在 Dust2 Web 中，我用 Three.js 渲染三维对战场景，通过 WebSocket 在客户端与房间服务器之间实时同步玩家位置。桌边的 Codex 状态屏由 RP2040-Zero 驱动，通过 USB 串口接收 Windows 端的更新，在 OLED 上显示 Codex 正在思考、调用工具，还是已经完成任务。
+<a name="硬件与设备"></a>
+
+- **Web 全栈开发**　用 Vue 或 React 构建交互界面，用 FastAPI 和 SQLite 实现数据检索与筛选。
+- **实时 3D 与多人联机**　用 Three.js 渲染浏览器中的三维场景，通过 Node.js 联机服务和 WebSocket 同步玩家位置。
+- **桌面应用与嵌入式开发**　用 TypeScript 和 Electron 开发 Windows 工具，也用 Python 通过 USB 串口与运行 MicroPython 的 RP2040 通信。
