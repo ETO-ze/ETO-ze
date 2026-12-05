@@ -40,4 +40,5 @@
 
 - **Web 全栈开发**　用 Vue 或 React 构建交互界面，用 FastAPI 和 SQLite 实现数据检索与筛选。
 - **实时 3D 与多人联机**　用 Three.js 渲染浏览器中的三维场景，通过 Node.js 联机服务和 WebSocket 同步玩家位置。
-- **桌面应用与嵌入式开发**　用 TypeScript 和 Electron 开发 Windows 工具，也用 Python 通过 USB 串口与运行 MicroPython 的 RP2040 通信。
+- **桌面应用与嵌入式开发**　用 TypeScript 和 Electron 开发 Windows 工具，也用 Python 通过 USB 串口与运行 MicroPython 的 Raspberry Pi 微控制器 通信。
+- **编程语言**　Web 应用使用 TypeScript 和 JavaScript，后端服务与自动化脚本使用 Python。Go 用于网络工具，C# 用于 Windows 应用，Java 用于 Minecraft 模组，GDScript 用于 Godot 游戏脚本。
