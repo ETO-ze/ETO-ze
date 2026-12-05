@@ -36,4 +36,4 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/powershell-dark.svg"><img src="./assets/stack/powershell-light.svg" alt="PowerShell" title="PowerShell" width="30" height="30"></picture>
 </p>
 
-<a name="硬件与设备"></a>我用 Vue 做地图检索，用 Three.js 和 WebSocket 同步玩家的位置。桌上的 RP2040 小屏显示 Codex 的工作状态。
+<a name="硬件与设备"></a>我用 Vue 开发美食地图的检索界面，把筛选结果和地图标记联动起来。按城市和菜系找到餐厅后，点开标记就能查看评分和长评。在 Dust2 Web 中，我用 Three.js 渲染三维对战场景，通过 WebSocket 在客户端与房间服务器之间实时同步玩家位置。桌边的 Codex 状态屏由 RP2040-Zero 驱动，通过 USB 串口接收 Windows 端的更新，在 OLED 上显示 Codex 正在思考、调用工具，还是已经完成任务。
