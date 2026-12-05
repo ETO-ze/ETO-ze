@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 72" role="img" aria-labelledby="name">
+  <title id="name">DUSKRAIN</title>
+  <style>
+    .lettering { fill: #242b2b }
+    .inlay { fill: #a84d24 }
+    @media (prefers-color-scheme: dark) {
+      .lettering { fill: #f5f3ea }
+      .inlay { fill: #f5aa70 }
+    }
+  </style>
+  <g class="lettering" fill-rule="evenodd" transform="translate(4 6)">
+    <path id="D" d="M0 0h31c18 0 28 10 28 27v6c0 17-10 27-28 27H0Zm11 10v40h20c11 0 17-6 17-17v-6c0-11-6-17-17-17Z"/>
+    <path id="U" d="M70 0h11v35c0 10 5 15 15 15h4c10 0 15-5 15-15V0h11v35c0 16-9 25-26 25h-4c-17 0-26-9-26-25Z"/>
+    <path id="S" d="M193 0l-6 10h-29c-6 0-9 2-9 7s3 7 9 7h15c13 0 20 6 20 17 0 12-8 19-21 19h-36l6-10h30c7 0 10-3 10-8s-3-8-10-8h-15c-12 0-19-6-19-17 0-10 8-17 20-17Z"/>
+    <path id="K" d="M206 0h11v25h7l23-25h14l-27 30 28 30h-15l-23-25h-7v25h-11Z"/>
+    <path id="R" d="M271 0h32c14 0 22 7 22 19 0 10-5 16-15 19l21 22h-15l-19-21h-15v21h-11Zm11 10v19h20c8 0 12-3 12-10 0-6-4-9-12-9Z"/>
+    <path id="A" d="m336 60 27-60h12l27 60h-12l-21-48-21 48Z"/>
+    <path class="inlay" d="m358.8 37 21.1 0 4.3 10h-29.8Z"/>
+    <path id="I" d="M413 0h11v60h-11Z"/>
+    <path id="N" d="M438 0h11l29 41V0h10v60h-10l-30-42v42h-10Z"/>
+  </g>
+</svg>

@@ -1,10 +1,20 @@
-# DuskRain
+<h1><a name="duskrain"></a><picture><source media="(max-width: 600px)" srcset="./assets/profile/masthead-compact.webp"><img src="./assets/profile/masthead-wide.webp" width="100%" alt="DUSKRAIN"></picture></h1>
 
-我是 [ETO-ze](https://duskrain.cn/resume/ "在线简历")，一名独立开发者。我做浏览器里的交互作品、Windows 桌面工具，也给小屏设备写软件。
+我是 ETO-ze，一名独立开发者。我做浏览器里的交互作品、Windows 桌面工具，也给小屏设备写软件。
 
-<a name="联系方式"></a>**[个人网站](https://duskrain.cn/)** · [全部仓库](https://github.com/ETO-ze?tab=repositories) · [邮件联系](mailto:prdusk.com@gmail.com)
+<p><a name="联系方式"></a>
+  <a href="https://duskrain.cn/"><picture><source media="(max-width: 991px) and (prefers-color-scheme: dark)" width="47%" height="44" srcset="./assets/profile/actions/site-dark.svg"><source media="(max-width: 991px)" width="47%" height="44" srcset="./assets/profile/actions/site-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/actions/site-dark.svg"><img src="./assets/profile/actions/site-light.svg" width="112" height="44" alt="个人官网"></picture></a>
+  <a href="https://duskrain.cn/resume/"><picture><source media="(max-width: 991px) and (prefers-color-scheme: dark)" width="47%" height="44" srcset="./assets/profile/actions/resume-dark.svg"><source media="(max-width: 991px)" width="47%" height="44" srcset="./assets/profile/actions/resume-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/actions/resume-dark.svg"><img src="./assets/profile/actions/resume-light.svg" width="112" height="44" alt="在线简历"></picture></a>
+  <a href="https://github.com/ETO-ze?tab=repositories"><picture><source media="(max-width: 991px) and (prefers-color-scheme: dark)" width="47%" height="44" srcset="./assets/profile/actions/repos-dark.svg"><source media="(max-width: 991px)" width="47%" height="44" srcset="./assets/profile/actions/repos-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/actions/repos-dark.svg"><img src="./assets/profile/actions/repos-light.svg" width="112" height="44" alt="全部仓库"></picture></a>
+  <a href="mailto:prdusk.com@gmail.com"><picture><source media="(max-width: 991px) and (prefers-color-scheme: dark)" width="47%" height="44" srcset="./assets/profile/actions/email-dark.svg"><source media="(max-width: 991px)" width="47%" height="44" srcset="./assets/profile/actions/email-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/actions/email-dark.svg"><img src="./assets/profile/actions/email-light.svg" width="112" height="44" alt="邮件联系"></picture></a>
+</p>
 
-<a name="精选项目"></a>**[试玩 Dust2 Web](https://cs2.duskrain.cn/perf/)**：在浏览器里选地图、建房间，或从大厅加入一场 5 对 5 对战。[项目源码](https://github.com/ETO-ze/dust2-web)
+<a name="精选项目"></a>**Dust2 Web**：在浏览器里选地图、建房间，或从大厅加入一场 5 对 5 对战。
+
+<p>
+  <a href="https://cs2.duskrain.cn/perf/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/actions/play-dark.svg"><img src="./assets/profile/actions/play-light.svg" width="136" height="44" alt="试玩 Dust2 Web"></picture></a>
+  <a href="https://github.com/ETO-ze/dust2-web"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/actions/source-dark.svg"><img src="./assets/profile/actions/source-light.svg" width="96" height="44" alt="项目源码"></picture></a>
+</p>
 
 <a name="技术栈"></a>
 
