@@ -1,4 +1,4 @@
-<h1><a name="duskrain"></a><picture><source media="(max-width: 600px)" srcset="./assets/profile/masthead-compact.webp"><img src="./assets/profile/masthead-wide.webp" width="100%" alt="DUSKRAIN"></picture></h1>
+<h1><a name="duskrain"></a><picture><source media="(max-width: 600px)" srcset="./assets/profile/masthead-compact.webp?v=5946b167"><img src="./assets/profile/masthead-wide.webp?v=38979ecf" width="100%" alt="DUSKRAIN"></picture></h1>
 
 我是 ETO-ze，一名独立开发者。我做浏览器里的交互作品、Windows 桌面工具，也给小屏设备写软件。
 
